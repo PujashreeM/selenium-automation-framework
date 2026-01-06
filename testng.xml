@@ -1,0 +1,17 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="AutomationFrameworkSuite" parallel="methods" thread-count="3">
+
+    <listeners>
+        <listener class-name="com.demo.listeners.ExtentTestListener"/>
+        <listener class-name="com.demo.listeners.RetryListener"/>
+    </listeners>
+
+    <test name="ParallelTests">
+        <classes>
+            <class name="com.demo.tests.LoginTest"/>
+            <class name="com.demo.tests.LoginTestWithExcel"/>
+            <class name="com.demo.tests.TrackingTest"/>
+        </classes>
+    </test>
+
+</suite>
